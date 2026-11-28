@@ -3,129 +3,155 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Data River</title>
+  <title>Data River | Online maths, physics, data science and career skills</title>
+  <meta name="description" content="Online tuition in maths, physics, data science, AI skills and career skills. Ace your exams and find the skills that make you AI-proof." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --deep:#0f2e3d; --teal:#1f7a8c; --mist:#eaf3f4; --foam:#ffffff; --amber:#f0b44c; --ink:#16262e; }
+    body { font-family:'Source Sans 3',system-ui,sans-serif; color:var(--ink); font-size:1.125rem; line-height:1.65; }
+    h1,h2,h3,h4 { font-family:'Bricolage Grotesque',system-ui,sans-serif; letter-spacing:-0.01em; line-height:1.15; }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline:3px solid var(--amber); outline-offset:2px; }
+    .btn { display:inline-block; background:var(--amber); color:var(--deep); font-weight:600; padding:.8rem 1.6rem; border-radius:.5rem; transition:background .2s; }
+    .btn:hover { background:#f6c875; }
+    .hero-bg { background:linear-gradient(180deg,var(--deep) 0%,#14465a 100%); }
+    .flow { height:48px; background:var(--mist); clip-path:ellipse(75% 100% at 50% 100%); margin-top:-1px; }
+    @media (prefers-reduced-motion:no-preference){ html{scroll-behavior:smooth;} }
+  </style>
 </head>
-<body class="bg-white text-gray-800 font-sans">
+<body class="bg-white">
+
   <!-- Header -->
-  <header class="bg-blue-900 text-white p-6">
-    <div class="max-w-6xl mx-auto flex justify-between items-center">
-      <h1 class="text-2xl font-bold">Data River</h1>
-      <nav class="space-x-4">
+  <header class="bg-[color:var(--deep)] text-white">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex flex-wrap justify-between items-center gap-3">
+      <a href="#top" class="text-2xl font-extrabold" style="font-family:'Bricolage Grotesque',sans-serif">Data River</a>
+      <nav class="flex flex-wrap gap-x-6 gap-y-1 text-base">
         <a href="#about" class="hover:underline">About</a>
         <a href="#services" class="hover:underline">Services</a>
+        <a href="#follow" class="hover:underline">Follow</a>
         <a href="#contact" class="hover:underline">Contact</a>
       </nav>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="bg-blue-100 py-20 text-center">
-    <h2 class="text-4xl font-bold mb-4">Transforming business processes across Yorkshire</h2>
-    
-  <!-- Lake image -->
-  <div class="flex justify-center my-10">
-    <img src="assets/images/lake.jpeg" alt="Data Lake" class="w-64 h-48 object-cover rounded-lg shadow-md" />
-  </div>
-  
-  <!-- Subtitle and paragraph about data lake -->
-  <h3 class="text-2xl font-semibold mb-4 text-center">Turn your data lake into a data river</h3>
-  <p class="text-lg max-w-3xl mx-auto mb-8 text-center">
-    Every business has a data lake - a collection of information such as sales records, inventory lists and customer query logs.
-  </p>
-  
-  <!-- River image -->
-  <div class="flex justify-center my-10">
-    <img src="assets/images/river.jpeg" alt="Data River" class="w-64 h-48 object-cover rounded-lg shadow-md" />
-  </div>
-  
-  <!-- Paragraph about data river -->
-  <p class="text-lg max-w-3xl mx-auto mb-8 text-center">
-    We help you transform this lake into a river. The flow of a data river can power value-generating machines of all shapes and sizes, let's find out how to unlock your value.
-  </p>
-  
-  <!-- CTA Button -->
-  <div class="text-center mb-12">
-    <a href="#contact" class="bg-blue-900 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
-      Book a Free Consultation
-    </a>
-  </div>
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero-bg text-white pt-16 pb-20 px-6">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-6">Learn the skills that AI can’t copy</h2>
+        <p class="text-xl max-w-2xl mx-auto mb-4 text-slate-100">
+          At Data River, we believe that understanding both AI (data) and reality (rivers) is key to finding your way in the modern world.
+        </p>
+        <p class="text-xl max-w-2xl mx-auto mb-10 text-slate-100">
+          Through the lessons we provide, you will learn how to ace your exam and discover the skills you possess which make you unique, and therefore AI-proof.
+        </p>
+        <a href="#contact" class="btn">Book a free consultation</a>
+      </div>
 
-  <!-- About Section -->
-  <section id="about" class="py-16 max-w-4xl mx-auto px-6">
-    <h3 class="text-3xl font-semibold mb-4">About Data River</h3>
-    <p class="text-lg mb-4">Founded in Leeds, Data River offers data science services tailored to the needs of small and medium-sized businesses.</p>
-    <p class="text-lg">From dashboards to machine learning prototypes, we develop tools that help you generate more leads, save time on administrative tasks and streamline business processes.</p>
-  </section>
+      <!-- Lake to river -->
+      <div class="max-w-4xl mx-auto mt-14 grid sm:grid-cols-2 gap-6">
+        <figure>
+          <img src="assets/images/lake.jpeg" alt="A still lake, representing data" class="w-full h-56 object-cover rounded-lg" />
+          <figcaption class="mt-3 text-base text-slate-200">Data: a still lake of information, full of potential.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/river.jpeg" alt="A flowing river, representing reality" class="w-full h-56 object-cover rounded-lg" />
+          <figcaption class="mt-3 text-base text-slate-200">Reality: a river that keeps moving. Learn to navigate it.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="flow" aria-hidden="true"></div>
 
-  <!-- Services Section -->
-  <section id="services" class="bg-gray-100 py-16 px-6">
-    <div class="max-w-6xl mx-auto">
-      <h3 class="text-3xl font-semibold mb-8 text-center">Our Services</h3>
-      <div class="grid md:grid-cols-2 gap-8">
-        <div>
-          <h4 class="text-xl font-bold mb-2">📊 Data Analysis & Visualization</h4>
-          <p>Explore and present your data clearly with dashboards and reports.</p>
-        </div>
-        <div>
-          <h4 class="text-xl font-bold mb-2">🧠 Machine Learning Prototypes</h4>
-          <p>Test and validate ML solutions tailored to your business goals.</p>
-        </div>
-        <div>
-          <h4 class="text-xl font-bold mb-2">🧹 Data Cleaning & Engineering</h4>
-          <p>Fix messy spreadsheets and prepare your data for meaningful use.</p>
-        </div>
-        <div>
-          <h4 class="text-xl font-bold mb-2">☁️ Cloud & API Integration</h4>
-          <p>Connect your tools and data sources with scalable automation.</p>
+    <!-- About -->
+    <section id="about" class="bg-[color:var(--mist)] pb-16 pt-6 px-6">
+      <div class="max-w-3xl mx-auto">
+        <h3 class="text-3xl md:text-4xl font-bold mb-5">About Data River</h3>
+        <p class="mb-4">Data River is an online education provider founded in Leeds. We teach maths, physics, data science and the career skills that turn knowledge into a job.</p>
+        <p class="mb-4">AI is changing what employers look for. We help you master the fundamentals, understand how data and AI really work, and see clearly what makes you different from a machine.</p>
+        <p>Every lesson is online, so you can learn from wherever you are.</p>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-16 px-6">
+      <div class="max-w-5xl mx-auto">
+        <h3 class="text-3xl md:text-4xl font-bold mb-10 text-center">Services</h3>
+        <div class="grid md:grid-cols-2 gap-x-12 gap-y-10">
+          <div class="border-l-4 border-[color:var(--teal)] pl-5">
+            <h4 class="text-xl font-bold mb-2">Maths and physics tuition</h4>
+            <p>Build solid foundations and exam technique, so you can solve problems with confidence.</p>
+          </div>
+          <div class="border-l-4 border-[color:var(--teal)] pl-5">
+            <h4 class="text-xl font-bold mb-2">Data science tuition</h4>
+            <p>Learn to clean, explore, visualise and model data, from first principles to real projects.</p>
+          </div>
+          <div class="border-l-4 border-[color:var(--teal)] pl-5">
+            <h4 class="text-xl font-bold mb-2">AI skills</h4>
+            <p>Understand how AI works, use it well, and know where your own judgement matters most.</p>
+          </div>
+          <div class="border-l-4 border-[color:var(--teal)] pl-5">
+            <h4 class="text-xl font-bold mb-2">Career skills</h4>
+            <p class="mb-3">Practical support for moving from learning to working.</p>
+            <ul class="list-disc pl-5 space-y-1">
+              <li>Job hunting</li>
+              <li>CV writing</li>
+              <li>Interview prep</li>
+            </ul>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Our Work Section -->
-  <section id="work" class="bg-gray-100 py-16 px-6">
-    <div class="max-w-4xl mx-auto">
-      <h3 class="text-3xl font-semibold mb-4">Our Work</h3>
-      <p class="mb-6">Explore our projects and see our data solutions in action:</p>
-      <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-8">
-        <a href="https://github.com/datariverspace" target="_blank" class="flex items-center space-x-2 text-blue-700 hover:text-blue-900">
-          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z"/>
-          </svg>
-          <span class="text-lg">GitHub</span>
-        </a>
-        <a href="https://www.instagram.com/datariveruk" target="_blank" class="flex items-center space-x-2 text-blue-700 hover:text-blue-900">
-          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 5.523 4.477 10 10 10s10-4.477 10-10c0-5.523-4.477-10-10-10zm0 3.75c1.69 0 1.891.007 2.558.037.619.028 1.156.126 1.626.27.44.171.813.4 1.186.772.371.373.6.747.771 1.186.144.47.243 1.007.271 1.626.03.667.036.868.036 2.558 0 1.69-.007 1.891-.036 2.558-.028.619-.127 1.156-.271 1.626-.171.44-.4.813-.771 1.186-.373.371-.747.6-1.186.771-.47.144-1.007.243-1.626.271-.667.03-.868.036-2.558.036s-1.891-.007-2.558-.036c-.619-.028-1.156-.127-1.626-.271-.44-.171-.813-.4-1.186-.771-.371-.373-.6-.747-.771-1.186-.144-.47-.243-1.007-.271-1.626C6.507 13.89 6.5 13.69 6.5 12c0-1.69.007-1.891.037-2.558.028-.619.126-1.156.27-1.626.171-.44.4-.813.772-1.186.373-.371.747-.6 1.186-.771.47-.144 1.007-.243 1.626-.271.667-.03.868-.037 2.558-.037zM12 8.25a3.75 3.75 0 100 7.5 3.75 3.75 0 000-7.5zm0 6.189a2.439 2.439 0 110-4.878 2.439 2.439 0 010 4.878zm3.924-6.32a.88.88 0 100-1.76.88.88 0 000 1.76z"/>
-          </svg>
-          <span class="text-lg">Instagram</span>
-        </a>
+    <!-- Follow -->
+    <section id="follow" class="bg-[color:var(--mist)] py-14 px-6">
+      <div class="max-w-4xl mx-auto text-center">
+        <h3 class="text-3xl font-bold mb-3">Follow our work</h3>
+        <p class="mb-6">See our projects and teaching resources.</p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4 sm:gap-10">
+          <a href="https://github.com/datariverspace" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 text-[color:var(--teal)] font-semibold hover:underline">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.instagram.com/datariveruk" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 text-[color:var(--teal)] font-semibold hover:underline">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 5.523 4.477 10 10 10s10-4.477 10-10c0-5.523-4.477-10-10-10zm0 3.75c1.69 0 1.891.007 2.558.037.619.028 1.156.126 1.626.27.44.171.813.4 1.186.772.371.373.6.747.771 1.186.144.47.243 1.007.271 1.626.03.667.036.868.036 2.558 0 1.69-.007 1.891-.036 2.558-.028.619-.127 1.156-.271 1.626-.171.44-.4.813-.771 1.186-.373.371-.747.6-1.186.771-.47.144-1.007.243-1.626.271-.667.03-.868.036-2.558.036s-1.891-.007-2.558-.036c-.619-.028-1.156-.127-1.626-.271-.44-.171-.813-.4-1.186-.771-.371-.373-.6-.747-.771-1.186-.144-.47-.243-1.007-.271-1.626C6.507 13.89 6.5 13.69 6.5 12c0-1.69.007-1.891.037-2.558.028-.619.126-1.156.27-1.626.171-.44.4-.813.772-1.186.373-.371.747-.6 1.186-.771.47-.144 1.007-.243 1.626-.271.667-.03.868-.037 2.558-.037zM12 8.25a3.75 3.75 0 100 7.5 3.75 3.75 0 000-7.5zm0 6.189a2.439 2.439 0 110-4.878 2.439 2.439 0 010 4.878zm3.924-6.32a.88.88 0 100-1.76.88.88 0 000 1.76z"/></svg>
+            <span>Instagram</span>
+          </a>
+        </div>
       </div>
-    </div>
-  </section>
-  
-  <!-- Contact Section -->
-  <section id="contact" class="py-16 px-6">
-    <div class="max-w-4xl mx-auto">
-      <h3 class="text-3xl font-semibold mb-4">Contact</h3>
-      <p class="mb-4">Ready to get started? Reach out directly or use the form below.</p>
-      <p class="mb-6">📧 <a href="mailto:bendatariver@gmail.com" class="text-blue-700 hover:underline">bendatariver@gmail.com</a></p>
+    </section>
 
-      <!-- Example using Formsubmit -->
-      <form action="https://formsubmit.co/bendatariver@gmail.com" method="POST" class="space-y-4">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="text" name="name" placeholder="Your Name" required class="w-full border p-3 rounded" />
-        <input type="email" name="email" placeholder="Your Email" required class="w-full border p-3 rounded" />
-        <textarea name="message" placeholder="Your Message" required class="w-full border p-3 rounded h-32"></textarea>
-        <button type="submit" class="bg-blue-900 text-white px-6 py-3 rounded hover:bg-blue-700">Send Message</button>
-      </form>
-    </div>
-  </section>
+    <!-- Contact -->
+    <section id="contact" class="py-16 px-6">
+      <div class="max-w-2xl mx-auto">
+        <h3 class="text-3xl md:text-4xl font-bold mb-4">Book a free consultation</h3>
+        <p class="mb-4">Tell us what you want to learn and we’ll suggest where to start. You can also email us directly.</p>
+        <p class="mb-8"><a href="mailto:bendatariver@gmail.com" class="text-[color:var(--teal)] font-semibold hover:underline">bendatariver@gmail.com</a></p>
+
+        <form action="https://formsubmit.co/bendatariver@gmail.com" method="POST" class="space-y-4">
+          <input type="hidden" name="_captcha" value="false" />
+          <label class="block">
+            <span class="block mb-1 font-semibold">Your name</span>
+            <input type="text" name="name" required class="w-full border border-slate-400 p-3 rounded" />
+          </label>
+          <label class="block">
+            <span class="block mb-1 font-semibold">Your email</span>
+            <input type="email" name="email" required class="w-full border border-slate-400 p-3 rounded" />
+          </label>
+          <label class="block">
+            <span class="block mb-1 font-semibold">What would you like help with?</span>
+            <textarea name="message" required class="w-full border border-slate-400 p-3 rounded h-32" placeholder="For example: A-level maths exams, learning Python, or preparing for interviews"></textarea>
+          </label>
+          <button type="submit" class="btn">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
 
   <!-- Footer -->
-  <footer class="bg-blue-900 text-white text-center py-6">
-    <p>&copy; 2025 Data River. All rights reserved.</p>
+  <footer class="bg-[color:var(--deep)] text-white text-center py-6 px-6">
+    <p>&copy; 2026 Data River. All rights reserved.</p>
   </footer>
 </body>
 </html>
